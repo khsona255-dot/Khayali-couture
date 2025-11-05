@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khayali Couture</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        h1 {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 80px;
+
+        }
+
+        .head1 {
+            margin: 50px;
+        }
+
+        a {
+            font-family: 'Times New Roman', Times, serif;
+
+        }
+
+
+        .container1 {
+            font-size: 15px;
+            width: 900px;
+            display: block;
+            margin: auto;
+
+
+        }
+
+        p {
+            text-align: center;
+            color: dimgrey;
+            margin-bottom: 50px;
+            font-family: sans-serif;
+        }
+
+        .jackets {
+            padding: 50px;
+            transition: 0.7s;
+        }
+
+        .jackets:hover {
+            transform: scale(1.1);
+            transition: 1s;
+
+        }
+
+        .container2 {
+            background-color: rgb(252, 250, 247);
+            font-family: 'Times New Roman', Times, serif
+        }
+
+        .h3 {
+
+            text-align: center;
+            font-family: 'Times New Roman', Times, serif;
+
+        }
+
+        .h3:hover {
+            padding: 10px;
+            transform: scaleX(1);
+            transition: 1s;
+        }
+
+        .banner {
+            width: 300px;
+            display: block;
+            margin: auto;
+        }
+
+        .btn {
+            border: none;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            display: block;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .container3 {
+            padding: 60px;
+            display: flex;
+            justify-content: center;
+            margin: auto;
+        }
+
+        .icon {
+            text-align: center;
+        }
+
+        .p3 {
+            margin-top: 20px;
+        }
+
+        .text4 {
+            text-decoration: none;
+        }
+
+        .hey {
+            font-family: 'Times New Roman', Times, serif;
+            margin-left: 50px;
+            margin-top: 60px;
+        }
+
+        .product {
+            text-align: center;
+        }
+
+        .productname {
+            font-size: 14px;
+            margin: 5px;
+        }
+
+        .price1 {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 18px;
+            color: rgb(112, 33, 33);
+            text-align: center;
+            cursor: pointer;
+            position: relative;
+            display: inline-block;
+            transition: 0 ease-in;
+            width: 120px;
+        }
+
+        .price1::after {
+            content: "ADD TO CART";
+            position: absolute;
+            margin-top: 30px;
+            left: 0;
+            top: 0;
+            right: 0;
+            opacity: 0;
+            transition: opacity 3s ease;
+        }
+
+        .price1:hover {
+            color: transparent;
+        }
+
+        .price1:hover::after {
+            opacity: 1;
+            color: rgb(86, 2, 2);
+        }
+
+        .productimage {
+            padding: 50px;
+            transition: 0.7s;
+        }
+
+        .productimage:hover {
+            transform: scale(1.1);
+            transition: 1s;
+        }
+
+        .container6 {
+            background-color: rgb(236, 232, 226);
+            margin-top: 80px;
+            padding: 100px;
+        }
+
+        .winter {
+            text-align: center;
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 40px;
+            color: darkgoldenrod;
+
+        }
+
+        .winter2 {
+            color: darkgoldenrod;
+
+        }
+
+        .btn3 {
+            color: rgb(177, 163, 127);
+            background-color: rgb(125, 50, 50);
+            border: none;
+            padding: 10px;
+
+            display: block;
+            margin: auto;
+        }
+
+        .testimonial-section {
+            text-align: center;
+            padding: 100px;
+            font-size: 25px;
+            background-color: rgb(252, 250, 247);
+            margin-top: 70px;
+
+        }
+
+        .head2 {
+            margin-top: 150px;
+        }
+
+        .container8 {
+            text-align: center;
+            display: block;
+            margin: auto;
+            padding-top: 50px;
+
+        }
+/* 
+        .button {
+            width: 100%;
+            padding: 1px;
+        } */
+
+        .hello {
+            margin-top: 50px;
+            padding: 40px;
+        }
+
+        .insta {
+            text-align: center;
+            color: rgb(146, 138, 138);
+        }
+
+        .fa {
+            padding-bottom: 20px;
+        }
+
+
+        .footer {
+            background: rgb(125, 50, 50);
+            color: #f3f1f1;
+            padding: 20px;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .footer h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color:
+                #ba882b;
+        }
+
+        .footer h3 {
+            margin-bottom: 15px;
+            font-size: 18px;
+            color: #e5c07b;
+        }
+
+        .footer p {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #ccc;
+        }
+
+        .footer ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer ul li a {
+            color: #bbb;
+            text-decoration: none;
+            font-size: 14px;
+            transition: 0.3s;
+        }
+
+        .footer ul li a:hover {
+            color: #e5c07b;
+        }
+
+        .footer-social a {
+            margin-right: 10px;
+            font-size: 18px;
+            color: #bbb;
+            transition: 0.3s;
+        }
+
+        .footer-social a:hover {
+            color: #e5c07b;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            border-top: 1px solid #333;
+            padding-top: 15px;
+            margin-top: 30px;
+            font-size: 13px;
+            color: #aaa;
+        }
+
+    </style>
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">KHAYALI</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#shop">Shop</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#blog">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#pages">Pages</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contacts</a>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="http://127.0.0.1:5500/blank.html">WISHLIST(0)</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-dark" href="http://127.0.0.1:5500/blank.html">CART(0)</a>
+                        </li>
+
+                    </ul>
+
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <!-- <button class="btn btn-outline-success" type="submit">Search</button> -->
+                </form>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class=" super_container">
+
+        <section id="home">
+            <div class="head1">
+                <h1 class="text-center">New</h1>
+                <h1 class="text-center">Collections</h1>
+            </div>
+        </section>
+        <div class="container1 text-center ">
+            <p class="text text-capitalize ">"Welcome to KHAYALI , where timeless style meets modern elegance.
+                Discover
+                curated collections designed
+                to bring confidence, comfort, and class to your everyday look.Each piece is thoughtfully crafted to
+                reflect
+                the
+                perfect balance of trend and tradition. Whether it’s for everyday wear or special moments, KHAYALI
+                is
+                here to redefine the way you dress and express yourself."</p>
+        </div>
+
+
+        <div id="shop" class="container-fluid container2 d-flex gap-3 ">
+            <div class="row">
+                <div class="col-4">
+                    <img class="jackets" src="banner-image-1.jpg" alt="" width="480px">
+                    <h3 class="h3">Soft Leather Jackets</h3>
+                    <p class="banner">"Experience the luxury of soft leather with a sleek, modern fit. Durable,
+                        versatile, and effortlessly stylish."</p>
+                    <button class="btn border-bottom"><a class="text text-dark" href="">Discover Now</a></button>
+                </div>
+                <div class="col-4">
+                    <img class="jackets" src="banner-image-2.jpg" alt="" width="480px">
+                    <h3 class="h3">Soft Leather Jackets</h3>
+                    <p class="banner">"Wrap yourself in effortless style with our soft leather jacket—lightweight,
+                        durable, and made to stand out."</p>
+                    <button class="btn border-bottom"><a class="text text-dark" href="">Discover Now</a></button>
+
+
+                </div>
+                <div class="col-4">
+                    <img class="jackets" src="banner-image-3a.jpg" alt="" width="480px">
+                    <h3 class="h3">Soft Leather Jackets</h3>
+                    <p class="banner">"Crafted from premium soft leather, this jacket combines comfort with timeless
+                        style. Perfect for elevating any outfit, day or night."</p>
+                    <button class="btn border-bottom"><a class="text text-dark" href="">Discover Now</a></button>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="container3 d-flex gap-3">
+            <div class="row">
+                <div class="col-4 icon">
+                    <i class="fa fa-shopping-bag " style="font-size:24px;color:rgb(128, 97, 16)"></i>
+                    <h3 class="banner2">Pick Up In Store</h3>
+                    <p class="p3">"Shop smart, collect fast. Your style is ready for pickup at our store."</p>
+                </div>
+
+                <div class="col-4 icon">
+                    <i class="fa fa-gift" style="font-size:24px;color:rgb(128, 97, 16)"></i>
+                    <h3 class="banner2">Special Packaging</h3>
+                    <p class="p3">"Beautifully wrapped, perfectly presented – special packaging available in store."</p>
+
+                </div>
+
+                <div class="col-4 icon">
+                    <i class="fa fa-refresh" style="font-size:24px;color:rgb(128, 97, 16)"></i>
+                    <h3 class="banner2">Free Global Returns</h3>
+                    <p class="p3">"Changed your mind? Return easily, anywhere – free global in-store returns."</p>
+
+                </div>
+            </div>
+
+        </div>
+
+
+        <div class=" container-fluid container4">
+            <div class="row">
+                <div class="col-4">
+                    <img class="jackets" src="cat-item1.jpg" alt="" width="480px">
+                    <button class="btn border-bottom"><a class="text text-secondary text4" href="http://127.0.0.1:5500/blank.html">SHOP FOR
+                            MEN</a></button>
+                </div>
+
+                <div class="col-4">
+                    <img class="jackets" src="cat-item2.jpg" alt="" width="480px">
+                    <button class="btn border-bottom"><a class="text text-secondary text4" href="http://127.0.0.1:5500/blank.html">SHOP FOR
+                            WOMEN</a></button>
+                </div>
+
+                <div class="col-4 ">
+                    <img class="jackets" src="sunglass.jpg" alt="" height="510px" width="480px">
+                    <button class="btn "><a class="text text-secondary text4"
+                            href="http://127.0.0.1:5500/blank.html">SHOP ACCESSORIES</a></button>
+                </div>
+            </div>
+        </div>
+
+
+        <div class=" container-fluid container5">
+            <h2 class="hey">OUR NEW ARRIVALS</h2>
+            <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner">
+
+
+                    <div class="carousel-item active">
+                        <div class="row">
+
+                            <div class="col-3">
+                                <img class="productimage" src="product-item-3.jpg" alt="" width="400px">
+                                <div class="product">
+                                    <p class="productname">DARK FLORISH ONEPIECE</p>
+                                    <span class="price1">$95.00</span>
+                                </div>
+                            </div>
+
+                            <div class="col-3">
+                                <img class="productimage" src="product-item-8.jpg" alt="" width="400px">
+                                <div class="product">
+                                    <p class="productname">BAGGY SHIRT</p>
+                                    <span class="price1">$55.00</span>
+                                </div>
+                            </div>
+
+                            <div class="col-3">
+                                <img class="productimage" src="product-item-6a" alt="" width="400px">
+                                <div class="product">
+                                    <p class="productname">COTTON OFF-WHITE SHIRT</p>
+                                    <span class="price1">$65.00</span>
+                                </div>
+                            </div>
+
+                            <div class="col-3">
+                                <img class="productimage" src="product-item-2.jpg" alt="" width="400px">
+                                <div class="product">
+                                    <p class="productname">CROP SWEATER</p>
+                                    <span class="price1">$50.00</span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="carousel-item">
+                        <div class="row">
+                            <div class="col-3">
+                                <img class="productimage" src="product-item-5.jpg" alt="" width="400px">
+                                <div class="product">
+                                    <p class="productname">HIGH NECK SWEATER</p>
+                                    <span class="price1">$70.00</span>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <img class="productimage" src="product-item-1.jpg" alt="" width="400px">
+                                <div class="product">
+                                    <p class="productname">WHITE SHIRT</p>
+                                    <span class="price1">$90.00</span>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <img class="productimage" src="product-item-7.jpg" alt="" width="400px">
+                                <div class="product">
+                                    <p class="productname">WIDE LEG JEANS</p>
+                                    <span class="price1">$100.00</span>
+                                </div>
+                            </div>
+                            <div class="col-3">
+                                <img class="productimage" src="product-item-4.jpg" alt="" width="400px">
+                                <div class="product">
+                                    <p class="productname">LOOSE FIT</p>
+                                    <span class="price1">$75.00</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel"
+                        data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#productCarousel"
+                        data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+
+
+
+
+
+
+                </div>
+            </div>
+
+        </div>
+
+        <div class=" container6">
+            <div class="row bg-light ">
+                <div class="col-6 ">
+                    <img class="" src="single-image-1.jpg" alt="" width="650px">
+                </div>
+                <div class="col-6">
+                    <div class="head2">
+                        <h2 class="winter">CLASSIC WINTER</h2>
+                        <h2 class="winter"> COLLECTION</h2>
+                    </div>
+                    <P class="winter2 text-capitalize ">Dramatic capes and floor-length coats are making a significant
+                        comeback, offering both warmth and
+                        sophistication. Opt for neutral tones like camel or charcoal for a timeless appeal, or choose
+                        bold jewel tones to make a statement.Enter the world of caped elegance—where luxurious layers
+                        sweep from hem to heart. Khayali’s signature capes and maxi coats transcend mere comfort,
+                        offering a blend of poise and power. Crafted in rich neutrals and vibrant jewel tones alike,
+                        each silhouette is designed to move, to captivate, and to tell your story—dramatically,
+                        effortlessly.</P>
+                    <button class="btn btn3">SHOP COLLECTION</button>
+                </div>
+            </div>
+        </div>
+
+
+        <div id="pages" class="container7">
+            <div class="row">
+                <div class="col-12">
+                    <video class="video" src="fashion video.mp4" width="100%" height="700px" poster="video-image.jpg"
+                        controls autoplay loop muted></video>
+                </div>
+            </div>
+        </div>
+
+
+        <section id="blog" class="testimonial-section">
+            <h4 class="text-secondary p-5">WE LOVE GOOD COMPLIMENT</h4>
+
+            <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class=" we carousel-inner text-secondary">
+
+                    <div class="carousel-item active">
+                        <blockquote>
+                            “More than expected crazy soft, flexible and best fitted white simple denim shirt.”
+                        </blockquote>
+                        <cite>CASUAL WAY</cite>
+                    </div>
+
+                    <div class="carousel-item">
+                        <blockquote>
+                            “Amazing quality, perfect fit and stylish design. Totally worth it!”
+                        </blockquote>
+                        <cite>URBAN STYLE</cite>
+                    </div>
+
+                    <div class="carousel-item">
+                        <blockquote>
+                            “Comfortable yet elegant. This collection exceeded expectations.”
+                        </blockquote>
+                        <cite>MODERN LOOK</cite>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+
+        <section id="contact" class="py-5">
+            <div class="container hello">
+                <div class="text-center mb-4">
+                    <h2 class="section-title">SIGN UP FOR OUR NEWSLETTER</h2>
+                </div>
+                <form class="row g-3 p-3">
+                    <div class="col-12 md-6">
+                        <input type="email" class="form-control" placeholder="Your Email" required>
+                    </div>
+                    <div class="col-12 text-center">
+                        <button type="submit" class="btn btn-dark p-3">SIGN UP</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+
+        <div class="container8">
+            <div class="row">
+                <i class="fa fa-instagram Follow" style="font-size:18px;color:dimgray">Follow us on instagram</i>
+                <div class="col-2">
+                    <a href="https://www.instagram.com/accounts/login/?hl=en"><img src="insta-item1.jpg" alt=""
+                            width="300">
+                    </a>
+                </div>
+                <div class="col-2">
+                    <a href="https://www.instagram.com/accounts/login/?hl=en"><img src="insta-item2.jpg" alt=""
+                            width="300">
+                    </a>
+                </div>
+                <div class="col-2">
+                    <a href="https://www.instagram.com/accounts/login/?hl=en"><img src=" insta-item3.jpg" alt=""
+                            width="300">
+                    </a>
+                </div>
+                <div class="col-2">
+                    <a href="https://www.instagram.com/accounts/login/?hl=en"><img src="insta-item4.jpg" alt=""
+                            width="300">
+                    </a>
+                </div>
+                <div class="col-2">
+                    <a href="https://www.instagram.com/accounts/login/?hl=en"><img src="insta-item5.jpg" alt=""
+                            width="300">
+                    </a>
+                </div>
+                <div class="col-2">
+                    <a href="https://www.instagram.com/accounts/login/?hl=en"><img src="insta-item6.jpg" alt=""
+                            width="300">
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <footer class="footer">
+            <div class="footer-container ">
+
+                <div class="footer-brand">
+                    <h2>Khayali Couture</h2>
+                    <p>Where timeless elegance meets modern style.</p>
+                </div>
+
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">Collection</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="footer-links">
+                    <h3>Customer Care</h3>
+                    <ul>
+                        <li><a href="#">Shipping & Returns</a></li>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="footer-social">
+                    <h3>Follow Us</h3>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2025 Khayali Couture. All Rights Reserved.</p>
+            </div>
+        </footer>
+
+
+
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous">
+        </script>
+
+</body>
+
+</html>
